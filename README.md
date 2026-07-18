@@ -1,6 +1,6 @@
-# ⚖️ 1955 — Citation-Verified Legal RAG Assistant
+ Legal RAG Assistant
 
-A production-grade, local Retrieval-Augmented Generation (RAG) system built for **The Protection of Civil Rights Act, 1955 (India)**. Engineered with **hybrid sparse-dense retrieval**, **cross-encoder reranking**, **two-model query routing**, and an **algorithmic citation verification engine** to eliminate LLM hallucinations.
+Retrieval-Augmented Generation (RAG) system built for **The Protection of Civil Rights Act, 1955 (India)**. Engineered with **hybrid sparse-dense retrieval**, **cross-encoder reranking**, **two-model query routing**, and an **algorithmic citation verification engine** to eliminate LLM hallucinations.
 
 ---
 
