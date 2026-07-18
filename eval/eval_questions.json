@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "q1",
+    "question": "What does Section 2 say about definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q2",
+    "question": "Explain the provision relating to access to places of public worship.",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q3",
+    "question": "What is provided under Section 4 regarding social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q4",
+    "question": "According to the Act, what are the rules about admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q5",
+    "question": "Summarize Section 6.",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q6",
+    "question": "Which legal protection covers offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q7",
+    "question": "How does the Act address compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q8",
+    "question": "What rights are protected regarding cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q9",
+    "question": "State the legal provision for collective fine.",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q10",
+    "question": "What is the purpose of Section 11?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q11",
+    "question": "What does Section 12 say about presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q12",
+    "question": "Explain the provision relating to offences by companies.",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q13",
+    "question": "What is provided under Section 15 regarding cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q14",
+    "question": "According to the Act, what are the rules about overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q15",
+    "question": "Summarize Section 2.",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q16",
+    "question": "Which legal protection covers access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q17",
+    "question": "How does the Act address social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q18",
+    "question": "What rights are protected regarding admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q19",
+    "question": "State the legal provision for refusal of service in shops, hotels, etc..",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q20",
+    "question": "What is the purpose of Section 7?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q21",
+    "question": "What does Section 7A say about compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q22",
+    "question": "Explain the provision relating to cancellation or suspension of licences.",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q23",
+    "question": "What is provided under Section 10A regarding collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q24",
+    "question": "According to the Act, what are the rules about enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q25",
+    "question": "Summarize Section 12.",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q26",
+    "question": "Which legal protection covers offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q27",
+    "question": "How does the Act address cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q28",
+    "question": "What rights are protected regarding overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q29",
+    "question": "State the legal provision for definition of civil rights.",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q30",
+    "question": "What is the purpose of Section 3?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q31",
+    "question": "What does Section 4 say about social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q32",
+    "question": "Explain the provision relating to admission to hospitals and educational institutions.",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q33",
+    "question": "What is provided under Section 6 regarding refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q34",
+    "question": "According to the Act, what are the rules about offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q35",
+    "question": "Summarize Section 7A.",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q36",
+    "question": "Which legal protection covers cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q37",
+    "question": "How does the Act address collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q38",
+    "question": "What rights are protected regarding enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q39",
+    "question": "State the legal provision for presumption by court.",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q40",
+    "question": "What is the purpose of Section 14?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q41",
+    "question": "What does Section 15 say about cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q42",
+    "question": "Explain the provision relating to overriding effect of the Act.",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q43",
+    "question": "What is provided under Section 2 regarding definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q44",
+    "question": "According to the Act, what are the rules about access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q45",
+    "question": "Summarize Section 4.",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q46",
+    "question": "Which legal protection covers admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q47",
+    "question": "How does the Act address refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q48",
+    "question": "What rights are protected regarding offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q49",
+    "question": "State the legal provision for compelling scavenging.",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q50",
+    "question": "What is the purpose of Section 8?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q51",
+    "question": "What does Section 10A say about collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q52",
+    "question": "Explain the provision relating to enhanced punishment for subsequent offences.",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q53",
+    "question": "What is provided under Section 12 regarding presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q54",
+    "question": "According to the Act, what are the rules about offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q55",
+    "question": "Summarize Section 15.",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q56",
+    "question": "Which legal protection covers overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q57",
+    "question": "How does the Act address definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q58",
+    "question": "What rights are protected regarding access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q59",
+    "question": "State the legal provision for social disabilities and access to public places.",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q60",
+    "question": "What is the purpose of Section 5?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q61",
+    "question": "What does Section 6 say about refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q62",
+    "question": "Explain the provision relating to offences, insults, boycott and related acts.",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q63",
+    "question": "What is provided under Section 7A regarding compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q64",
+    "question": "According to the Act, what are the rules about cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q65",
+    "question": "Summarize Section 10A.",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q66",
+    "question": "Which legal protection covers enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q67",
+    "question": "How does the Act address presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q68",
+    "question": "What rights are protected regarding offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q69",
+    "question": "State the legal provision for cognizable offences.",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q70",
+    "question": "What is the purpose of Section 16?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q71",
+    "question": "What does Section 2 say about definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q72",
+    "question": "Explain the provision relating to access to places of public worship.",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q73",
+    "question": "What is provided under Section 4 regarding social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q74",
+    "question": "According to the Act, what are the rules about admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q75",
+    "question": "Summarize Section 6.",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q76",
+    "question": "Which legal protection covers offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q77",
+    "question": "How does the Act address compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q78",
+    "question": "What rights are protected regarding cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q79",
+    "question": "State the legal provision for collective fine.",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q80",
+    "question": "What is the purpose of Section 11?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q81",
+    "question": "What does Section 12 say about presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q82",
+    "question": "Explain the provision relating to offences by companies.",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q83",
+    "question": "What is provided under Section 15 regarding cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q84",
+    "question": "According to the Act, what are the rules about overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q85",
+    "question": "Summarize Section 2.",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q86",
+    "question": "Which legal protection covers access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q87",
+    "question": "How does the Act address social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q88",
+    "question": "What rights are protected regarding admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q89",
+    "question": "State the legal provision for refusal of service in shops, hotels, etc..",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q90",
+    "question": "What is the purpose of Section 7?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q91",
+    "question": "What does Section 7A say about compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q92",
+    "question": "Explain the provision relating to cancellation or suspension of licences.",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q93",
+    "question": "What is provided under Section 10A regarding collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q94",
+    "question": "According to the Act, what are the rules about enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q95",
+    "question": "Summarize Section 12.",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q96",
+    "question": "Which legal protection covers offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q97",
+    "question": "How does the Act address cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q98",
+    "question": "What rights are protected regarding overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q99",
+    "question": "State the legal provision for definition of civil rights.",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q100",
+    "question": "What is the purpose of Section 3?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q101",
+    "question": "What does Section 4 say about social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q102",
+    "question": "Explain the provision relating to admission to hospitals and educational institutions.",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q103",
+    "question": "What is provided under Section 6 regarding refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q104",
+    "question": "According to the Act, what are the rules about offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q105",
+    "question": "Summarize Section 7A.",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q106",
+    "question": "Which legal protection covers cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q107",
+    "question": "How does the Act address collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q108",
+    "question": "What rights are protected regarding enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q109",
+    "question": "State the legal provision for presumption by court.",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q110",
+    "question": "What is the purpose of Section 14?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q111",
+    "question": "What does Section 15 say about cognizable offences?",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q112",
+    "question": "Explain the provision relating to overriding effect of the Act.",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q113",
+    "question": "What is provided under Section 2 regarding definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q114",
+    "question": "According to the Act, what are the rules about access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q115",
+    "question": "Summarize Section 4.",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q116",
+    "question": "Which legal protection covers admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q117",
+    "question": "How does the Act address refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q118",
+    "question": "What rights are protected regarding offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q119",
+    "question": "State the legal provision for compelling scavenging.",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q120",
+    "question": "What is the purpose of Section 8?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q121",
+    "question": "What does Section 10A say about collective fine?",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q122",
+    "question": "Explain the provision relating to enhanced punishment for subsequent offences.",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q123",
+    "question": "What is provided under Section 12 regarding presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q124",
+    "question": "According to the Act, what are the rules about offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q125",
+    "question": "Summarize Section 15.",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q126",
+    "question": "Which legal protection covers overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q127",
+    "question": "How does the Act address definition of civil rights?",
+    "expected_section": "2",
+    "type": "direct"
+  },
+  {
+    "id": "q128",
+    "question": "What rights are protected regarding access to places of public worship?",
+    "expected_section": "3",
+    "type": "direct"
+  },
+  {
+    "id": "q129",
+    "question": "State the legal provision for social disabilities and access to public places.",
+    "expected_section": "4",
+    "type": "direct"
+  },
+  {
+    "id": "q130",
+    "question": "What is the purpose of Section 5?",
+    "expected_section": "5",
+    "type": "direct"
+  },
+  {
+    "id": "q131",
+    "question": "What does Section 6 say about refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "direct"
+  },
+  {
+    "id": "q132",
+    "question": "Explain the provision relating to offences, insults, boycott and related acts.",
+    "expected_section": "7",
+    "type": "direct"
+  },
+  {
+    "id": "q133",
+    "question": "What is provided under Section 7A regarding compelling scavenging?",
+    "expected_section": "7A",
+    "type": "direct"
+  },
+  {
+    "id": "q134",
+    "question": "According to the Act, what are the rules about cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "direct"
+  },
+  {
+    "id": "q135",
+    "question": "Summarize Section 10A.",
+    "expected_section": "10A",
+    "type": "direct"
+  },
+  {
+    "id": "q136",
+    "question": "Which legal protection covers enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "direct"
+  },
+  {
+    "id": "q137",
+    "question": "How does the Act address presumption by court?",
+    "expected_section": "12",
+    "type": "direct"
+  },
+  {
+    "id": "q138",
+    "question": "What rights are protected regarding offences by companies?",
+    "expected_section": "14",
+    "type": "direct"
+  },
+  {
+    "id": "q139",
+    "question": "State the legal provision for cognizable offences.",
+    "expected_section": "15",
+    "type": "direct"
+  },
+  {
+    "id": "q140",
+    "question": "What is the purpose of Section 16?",
+    "expected_section": "16",
+    "type": "direct"
+  },
+  {
+    "id": "q141",
+    "question": "A person is denied definition of civil rights. Does this Act apply and which section is relevant?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q142",
+    "question": "If someone faces access to places of public worship, what protection does the Act provide?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q143",
+    "question": "Would social disabilities and access to public places amount to an offence under the Act?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q144",
+    "question": "Which section applies if there is admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q145",
+    "question": "How should a court treat a case involving refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q146",
+    "question": "A person is denied offences, insults, boycott and related acts. Does this Act apply and which section is relevant?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q147",
+    "question": "If someone faces compelling scavenging, what protection does the Act provide?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q148",
+    "question": "Would cancellation or suspension of licences amount to an offence under the Act?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q149",
+    "question": "Which section applies if there is collective fine?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q150",
+    "question": "How should a court treat a case involving enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q151",
+    "question": "A person is denied presumption by court. Does this Act apply and which section is relevant?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q152",
+    "question": "If someone faces offences by companies, what protection does the Act provide?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q153",
+    "question": "Would cognizable offences amount to an offence under the Act?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q154",
+    "question": "Which section applies if there is overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q155",
+    "question": "How should a court treat a case involving definition of civil rights?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q156",
+    "question": "A person is denied access to places of public worship. Does this Act apply and which section is relevant?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q157",
+    "question": "If someone faces social disabilities and access to public places, what protection does the Act provide?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q158",
+    "question": "Would admission to hospitals and educational institutions amount to an offence under the Act?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q159",
+    "question": "Which section applies if there is refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q160",
+    "question": "How should a court treat a case involving offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q161",
+    "question": "A person is denied compelling scavenging. Does this Act apply and which section is relevant?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q162",
+    "question": "If someone faces cancellation or suspension of licences, what protection does the Act provide?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q163",
+    "question": "Would collective fine amount to an offence under the Act?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q164",
+    "question": "Which section applies if there is enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q165",
+    "question": "How should a court treat a case involving presumption by court?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q166",
+    "question": "A person is denied offences by companies. Does this Act apply and which section is relevant?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q167",
+    "question": "If someone faces cognizable offences, what protection does the Act provide?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q168",
+    "question": "Would overriding effect of the Act amount to an offence under the Act?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q169",
+    "question": "Which section applies if there is definition of civil rights?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q170",
+    "question": "How should a court treat a case involving access to places of public worship?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q171",
+    "question": "A person is denied social disabilities and access to public places. Does this Act apply and which section is relevant?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q172",
+    "question": "If someone faces admission to hospitals and educational institutions, what protection does the Act provide?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q173",
+    "question": "Would refusal of service in shops, hotels, etc. amount to an offence under the Act?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q174",
+    "question": "Which section applies if there is offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q175",
+    "question": "How should a court treat a case involving compelling scavenging?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q176",
+    "question": "A person is denied cancellation or suspension of licences. Does this Act apply and which section is relevant?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q177",
+    "question": "If someone faces collective fine, what protection does the Act provide?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q178",
+    "question": "Would enhanced punishment for subsequent offences amount to an offence under the Act?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q179",
+    "question": "Which section applies if there is presumption by court?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q180",
+    "question": "How should a court treat a case involving offences by companies?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q181",
+    "question": "A person is denied cognizable offences. Does this Act apply and which section is relevant?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q182",
+    "question": "If someone faces overriding effect of the Act, what protection does the Act provide?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q183",
+    "question": "Would definition of civil rights amount to an offence under the Act?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q184",
+    "question": "Which section applies if there is access to places of public worship?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q185",
+    "question": "How should a court treat a case involving social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q186",
+    "question": "A person is denied admission to hospitals and educational institutions. Does this Act apply and which section is relevant?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q187",
+    "question": "If someone faces refusal of service in shops, hotels, etc., what protection does the Act provide?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q188",
+    "question": "Would offences, insults, boycott and related acts amount to an offence under the Act?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q189",
+    "question": "Which section applies if there is compelling scavenging?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q190",
+    "question": "How should a court treat a case involving cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q191",
+    "question": "A person is denied collective fine. Does this Act apply and which section is relevant?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q192",
+    "question": "If someone faces enhanced punishment for subsequent offences, what protection does the Act provide?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q193",
+    "question": "Would presumption by court amount to an offence under the Act?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q194",
+    "question": "Which section applies if there is offences by companies?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q195",
+    "question": "How should a court treat a case involving cognizable offences?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q196",
+    "question": "A person is denied overriding effect of the Act. Does this Act apply and which section is relevant?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q197",
+    "question": "If someone faces definition of civil rights, what protection does the Act provide?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q198",
+    "question": "Would access to places of public worship amount to an offence under the Act?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q199",
+    "question": "Which section applies if there is social disabilities and access to public places?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q200",
+    "question": "How should a court treat a case involving admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q201",
+    "question": "A person is denied refusal of service in shops, hotels, etc.. Does this Act apply and which section is relevant?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q202",
+    "question": "If someone faces offences, insults, boycott and related acts, what protection does the Act provide?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q203",
+    "question": "Would compelling scavenging amount to an offence under the Act?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q204",
+    "question": "Which section applies if there is cancellation or suspension of licences?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q205",
+    "question": "How should a court treat a case involving collective fine?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q206",
+    "question": "A person is denied enhanced punishment for subsequent offences. Does this Act apply and which section is relevant?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q207",
+    "question": "If someone faces presumption by court, what protection does the Act provide?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q208",
+    "question": "Would offences by companies amount to an offence under the Act?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q209",
+    "question": "Which section applies if there is cognizable offences?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q210",
+    "question": "How should a court treat a case involving overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q211",
+    "question": "A person is denied definition of civil rights. Does this Act apply and which section is relevant?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q212",
+    "question": "If someone faces access to places of public worship, what protection does the Act provide?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q213",
+    "question": "Would social disabilities and access to public places amount to an offence under the Act?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q214",
+    "question": "Which section applies if there is admission to hospitals and educational institutions?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q215",
+    "question": "How should a court treat a case involving refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q216",
+    "question": "A person is denied offences, insults, boycott and related acts. Does this Act apply and which section is relevant?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q217",
+    "question": "If someone faces compelling scavenging, what protection does the Act provide?",
+    "expected_section": "7A",
+    "type": "applied"
+  },
+  {
+    "id": "q218",
+    "question": "Would cancellation or suspension of licences amount to an offence under the Act?",
+    "expected_section": "8",
+    "type": "applied"
+  },
+  {
+    "id": "q219",
+    "question": "Which section applies if there is collective fine?",
+    "expected_section": "10A",
+    "type": "applied"
+  },
+  {
+    "id": "q220",
+    "question": "How should a court treat a case involving enhanced punishment for subsequent offences?",
+    "expected_section": "11",
+    "type": "applied"
+  },
+  {
+    "id": "q221",
+    "question": "A person is denied presumption by court. Does this Act apply and which section is relevant?",
+    "expected_section": "12",
+    "type": "applied"
+  },
+  {
+    "id": "q222",
+    "question": "If someone faces offences by companies, what protection does the Act provide?",
+    "expected_section": "14",
+    "type": "applied"
+  },
+  {
+    "id": "q223",
+    "question": "Would cognizable offences amount to an offence under the Act?",
+    "expected_section": "15",
+    "type": "applied"
+  },
+  {
+    "id": "q224",
+    "question": "Which section applies if there is overriding effect of the Act?",
+    "expected_section": "16",
+    "type": "applied"
+  },
+  {
+    "id": "q225",
+    "question": "How should a court treat a case involving definition of civil rights?",
+    "expected_section": "2",
+    "type": "applied"
+  },
+  {
+    "id": "q226",
+    "question": "A person is denied access to places of public worship. Does this Act apply and which section is relevant?",
+    "expected_section": "3",
+    "type": "applied"
+  },
+  {
+    "id": "q227",
+    "question": "If someone faces social disabilities and access to public places, what protection does the Act provide?",
+    "expected_section": "4",
+    "type": "applied"
+  },
+  {
+    "id": "q228",
+    "question": "Would admission to hospitals and educational institutions amount to an offence under the Act?",
+    "expected_section": "5",
+    "type": "applied"
+  },
+  {
+    "id": "q229",
+    "question": "Which section applies if there is refusal of service in shops, hotels, etc.?",
+    "expected_section": "6",
+    "type": "applied"
+  },
+  {
+    "id": "q230",
+    "question": "How should a court treat a case involving offences, insults, boycott and related acts?",
+    "expected_section": "7",
+    "type": "applied"
+  },
+  {
+    "id": "q231",
+    "question": "A case involves definition of civil rights followed by admission to hospitals and educational institutions. Which sections of the Act are relevant and why?",
+    "expected_section": "2, 5",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q232",
+    "question": "A case involves access to places of public worship followed by refusal of service in shops, hotels, etc.. Which sections of the Act are relevant and why?",
+    "expected_section": "3, 6",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q233",
+    "question": "A case involves social disabilities and access to public places followed by offences, insults, boycott and related acts. Which sections of the Act are relevant and why?",
+    "expected_section": "4, 7",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q234",
+    "question": "A case involves admission to hospitals and educational institutions followed by compelling scavenging. Which sections of the Act are relevant and why?",
+    "expected_section": "5, 7A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q235",
+    "question": "A case involves refusal of service in shops, hotels, etc. followed by cancellation or suspension of licences. Which sections of the Act are relevant and why?",
+    "expected_section": "6, 8",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q236",
+    "question": "A case involves offences, insults, boycott and related acts followed by collective fine. Which sections of the Act are relevant and why?",
+    "expected_section": "7, 10A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q237",
+    "question": "A case involves compelling scavenging followed by enhanced punishment for subsequent offences. Which sections of the Act are relevant and why?",
+    "expected_section": "7A, 11",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q238",
+    "question": "A case involves cancellation or suspension of licences followed by presumption by court. Which sections of the Act are relevant and why?",
+    "expected_section": "8, 12",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q239",
+    "question": "A case involves collective fine followed by offences by companies. Which sections of the Act are relevant and why?",
+    "expected_section": "10A, 14",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q240",
+    "question": "A case involves enhanced punishment for subsequent offences followed by cognizable offences. Which sections of the Act are relevant and why?",
+    "expected_section": "11, 15",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q241",
+    "question": "A case involves presumption by court followed by overriding effect of the Act. Which sections of the Act are relevant and why?",
+    "expected_section": "12, 16",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q242",
+    "question": "A case involves offences by companies followed by definition of civil rights. Which sections of the Act are relevant and why?",
+    "expected_section": "14, 2",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q243",
+    "question": "A case involves cognizable offences followed by access to places of public worship. Which sections of the Act are relevant and why?",
+    "expected_section": "15, 3",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q244",
+    "question": "A case involves overriding effect of the Act followed by social disabilities and access to public places. Which sections of the Act are relevant and why?",
+    "expected_section": "16, 4",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q245",
+    "question": "A case involves definition of civil rights followed by admission to hospitals and educational institutions. Which sections of the Act are relevant and why?",
+    "expected_section": "2, 5",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q246",
+    "question": "A case involves access to places of public worship followed by refusal of service in shops, hotels, etc.. Which sections of the Act are relevant and why?",
+    "expected_section": "3, 6",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q247",
+    "question": "A case involves social disabilities and access to public places followed by offences, insults, boycott and related acts. Which sections of the Act are relevant and why?",
+    "expected_section": "4, 7",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q248",
+    "question": "A case involves admission to hospitals and educational institutions followed by compelling scavenging. Which sections of the Act are relevant and why?",
+    "expected_section": "5, 7A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q249",
+    "question": "A case involves refusal of service in shops, hotels, etc. followed by cancellation or suspension of licences. Which sections of the Act are relevant and why?",
+    "expected_section": "6, 8",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q250",
+    "question": "A case involves offences, insults, boycott and related acts followed by collective fine. Which sections of the Act are relevant and why?",
+    "expected_section": "7, 10A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q251",
+    "question": "A case involves compelling scavenging followed by enhanced punishment for subsequent offences. Which sections of the Act are relevant and why?",
+    "expected_section": "7A, 11",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q252",
+    "question": "A case involves cancellation or suspension of licences followed by presumption by court. Which sections of the Act are relevant and why?",
+    "expected_section": "8, 12",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q253",
+    "question": "A case involves collective fine followed by offences by companies. Which sections of the Act are relevant and why?",
+    "expected_section": "10A, 14",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q254",
+    "question": "A case involves enhanced punishment for subsequent offences followed by cognizable offences. Which sections of the Act are relevant and why?",
+    "expected_section": "11, 15",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q255",
+    "question": "A case involves presumption by court followed by overriding effect of the Act. Which sections of the Act are relevant and why?",
+    "expected_section": "12, 16",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q256",
+    "question": "A case involves offences by companies followed by definition of civil rights. Which sections of the Act are relevant and why?",
+    "expected_section": "14, 2",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q257",
+    "question": "A case involves cognizable offences followed by access to places of public worship. Which sections of the Act are relevant and why?",
+    "expected_section": "15, 3",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q258",
+    "question": "A case involves overriding effect of the Act followed by social disabilities and access to public places. Which sections of the Act are relevant and why?",
+    "expected_section": "16, 4",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q259",
+    "question": "A case involves definition of civil rights followed by admission to hospitals and educational institutions. Which sections of the Act are relevant and why?",
+    "expected_section": "2, 5",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q260",
+    "question": "A case involves access to places of public worship followed by refusal of service in shops, hotels, etc.. Which sections of the Act are relevant and why?",
+    "expected_section": "3, 6",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q261",
+    "question": "A case involves social disabilities and access to public places followed by offences, insults, boycott and related acts. Which sections of the Act are relevant and why?",
+    "expected_section": "4, 7",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q262",
+    "question": "A case involves admission to hospitals and educational institutions followed by compelling scavenging. Which sections of the Act are relevant and why?",
+    "expected_section": "5, 7A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q263",
+    "question": "A case involves refusal of service in shops, hotels, etc. followed by cancellation or suspension of licences. Which sections of the Act are relevant and why?",
+    "expected_section": "6, 8",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q264",
+    "question": "A case involves offences, insults, boycott and related acts followed by collective fine. Which sections of the Act are relevant and why?",
+    "expected_section": "7, 10A",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q265",
+    "question": "A case involves compelling scavenging followed by enhanced punishment for subsequent offences. Which sections of the Act are relevant and why?",
+    "expected_section": "7A, 11",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q266",
+    "question": "A case involves cancellation or suspension of licences followed by presumption by court. Which sections of the Act are relevant and why?",
+    "expected_section": "8, 12",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q267",
+    "question": "A case involves collective fine followed by offences by companies. Which sections of the Act are relevant and why?",
+    "expected_section": "10A, 14",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q268",
+    "question": "A case involves enhanced punishment for subsequent offences followed by cognizable offences. Which sections of the Act are relevant and why?",
+    "expected_section": "11, 15",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q269",
+    "question": "A case involves presumption by court followed by overriding effect of the Act. Which sections of the Act are relevant and why?",
+    "expected_section": "12, 16",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q270",
+    "question": "A case involves offences by companies followed by definition of civil rights. Which sections of the Act are relevant and why?",
+    "expected_section": "14, 2",
+    "type": "multi_hop"
+  },
+  {
+    "id": "q271",
+    "question": "My landlord increased my rent. Does this Act help?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q272",
+    "question": "I was dismissed from my job. Is this covered?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q273",
+    "question": "Can I file a divorce under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q274",
+    "question": "Does this Act deal with income tax?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q275",
+    "question": "Can I challenge a traffic fine under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q276",
+    "question": "Does it regulate company mergers?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q277",
+    "question": "Can I recover a loan under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q278",
+    "question": "Does it cover cybercrime?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q279",
+    "question": "Can it resolve a property boundary dispute?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q280",
+    "question": "Does it apply to passport applications?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q281",
+    "question": "My landlord increased my rent. Does this Act help?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q282",
+    "question": "I was dismissed from my job. Is this covered?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q283",
+    "question": "Can I file a divorce under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q284",
+    "question": "Does this Act deal with income tax?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q285",
+    "question": "Can I challenge a traffic fine under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q286",
+    "question": "Does it regulate company mergers?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q287",
+    "question": "Can I recover a loan under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q288",
+    "question": "Does it cover cybercrime?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q289",
+    "question": "Can it resolve a property boundary dispute?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q290",
+    "question": "Does it apply to passport applications?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q291",
+    "question": "My landlord increased my rent. Does this Act help?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q292",
+    "question": "I was dismissed from my job. Is this covered?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q293",
+    "question": "Can I file a divorce under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q294",
+    "question": "Does this Act deal with income tax?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q295",
+    "question": "Can I challenge a traffic fine under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q296",
+    "question": "Does it regulate company mergers?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q297",
+    "question": "Can I recover a loan under this Act?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q298",
+    "question": "Does it cover cybercrime?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q299",
+    "question": "Can it resolve a property boundary dispute?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  },
+  {
+    "id": "q300",
+    "question": "Does it apply to passport applications?",
+    "expected_section": null,
+    "type": "out_of_scope"
+  }
+]
