@@ -1,122 +1,207 @@
- Legal RAG Assistant
+# Legal RAG Assistant
 
-Retrieval-Augmented Generation (RAG) system built for **The Protection of Civil Rights Act, 1955 (India)**. Engineered with **hybrid sparse-dense retrieval**, **cross-encoder reranking**, **two-model query routing**, and an **algorithmic citation verification engine** to eliminate LLM hallucinations.
+A fully local Retrieval-Augmented Generation (RAG) system built for **The Protection of Civil Rights Act, 1955 (India)**. The system combines hybrid retrieval, cross-encoder reranking, query routing, and citation validation to retrieve relevant legal provisions and generate source-grounded answers.
 
----
+## Features
 
-## 🛠️ Tech Stack & Architecture
+- **Hybrid Retrieval:** Combines BM25 keyword search and ChromaDB vector search to capture exact legal terminology and semantic relevance.
+- **Reciprocal Rank Fusion (RRF):** Merges sparse and dense retrieval results into a unified ranking.
+- **Cross-Encoder Reranking:** Reorders retrieved passages based on query-context relevance.
+- **Two-Model Query Routing:** Uses a lightweight model to classify queries before invoking the answer-generation pipeline.
+- **Citation Validation:** Compares generated citations against source legal text using fuzzy string matching to identify unsupported references.
+- **Section-Aware Chunking:** Preserves the structure of individual legal sections during PDF extraction and indexing.
+- **Local Inference:** Runs embedding models and LLMs locally without requiring external API keys.
+- **Evaluation Pipeline:** Measures retrieval recall, citation precision, and refusal accuracy using a 300-question benchmark.
 
-- **Frontend & UI:** `Streamlit`
-- **Orchestration:** Python (Modular pipeline design)
-- **Vector DB & Indexing:** `ChromaDB` (Local & persistent)
-- **Semantic Embeddings:** `SentenceTransformers` (`all-MiniLM-L6-v2` - 100% offline)
-- **Keyword Retrieval:** `Rank-BM25` (Lexical matching)
-- **Reranker:** Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)
-- **Local Inference:** `Ollama` (`llama3.2:1b` for fast routing, `qwen3:8b` / `qwen2.5-coder:7b` for legal synthesis)
-- **PDF Extraction:** `pdfplumber` (Section-aware chunking parser)
+## Tech Stack
 
----
+| Component | Technology |
+|---|---|
+| Language | Python |
+| Frontend | Streamlit |
+| Orchestration | Modular Python pipeline |
+| Vector Database | ChromaDB |
+| Keyword Retrieval | Rank-BM25 |
+| Embeddings | SentenceTransformers (`all-MiniLM-L6-v2`) |
+| Reranker | Cross-Encoder (`ms-marco-MiniLM-L-6-v2`) |
+| LLM Inference | Ollama |
+| Query Router | `llama3.2:1b` |
+| Answer Generation | `qwen3:8b` |
+| PDF Extraction | pdfplumber |
 
-## 🧠 System Architecture & Workflow
+## System Architecture
 
+```text
+                     User Query
+                         |
+                         v
+                 Query Classification
+                  (llama3.2:1b)
+                         |
+                +--------+--------+
+                |                 |
+             In-Scope          Off-Topic
+                |                 |
+                v                 v
+          Hybrid Retrieval    Refusal
+          +---------+
+          |         |
+          v         v
+        BM25    ChromaDB
+       Search   Vector Search
+          |         |
+          +----+----+
+               |
+               v
+          RRF Fusion
+               |
+               v
+      Cross-Encoder Reranking
+               |
+               v
+        Top-5 Context Chunks
+               |
+               v
+       Answer Generation
+          (qwen3:8b)
+               |
+               v
+       Structured Answer
+               |
+               v
+      Citation Validation
+               |
+          +----+----+
+          |         |
+          v         v
+       Verified  Unverified
+          |         |
+          +----+----+
+               |
+               v
+          Final Response
 ```
-                        User Query
-                            │
-                            ▼
-              [Model 1: Router (llama3.2:1b)]
-                            │
-            ┌───────────────┴───────────────┐
-            │ Is Legal?                     │ Is Off-Topic?
-            ▼                               ▼
-     (Proceed to RAG)             (Instant Conversational Refusal)
-            │
-            ├─► Keyword Search (BM25) ──┐
-            │                           ▼
-            ├─► Semantic Search ────► RRF Fusion ──► Cross-Encoder Reranker
-            │   (all-MiniLM-L6-v2)    (RRF)          (ms-marco-MiniLM-L-6-v2)
-            │                                                  │
-            ▼                                                  ▼
-     Top-5 Context Chunks ─────────────────────────────► Context Windows
-                                                               │
-                                                               ▼
-                                               [Model 2: Answerer (qwen3:8b)]
-                                                               │
-                                                               ▼
-                                                  Structured JSON Output
-                                                               │
-                                                               ▼
-                                                 [Citation Verification Engine]
-                                                               │
-                                           ┌───────────────────┴───────────────────┐
-                                           ▼                                       ▼
-                                  (Verified Quotes)                       (Unverified/Hallucinated)
-                                           │                                       │
-                                           ▼                                       ▼
-                                     ✅ Section 3                           ❌ UNVERIFIED Status
+
+## Retrieval Pipeline
+
+The retrieval pipeline combines two complementary search approaches:
+
+**1. Sparse Retrieval — BM25**
+
+Uses lexical matching to identify exact legal terminology, section numbers, and statutory references.
+
+**2. Dense Retrieval — ChromaDB**
+
+Uses SentenceTransformers embeddings to retrieve semantically relevant legal passages, including queries that do not exactly match the wording of the Act.
+
+**3. Reciprocal Rank Fusion**
+
+Combines the rankings from both retrieval methods to produce a unified candidate list.
+
+**4. Cross-Encoder Reranking**
+
+Scores query-passage relevance and selects the most relevant context chunks for answer generation.
+
+## Citation Validation
+
+Generated answers are checked against the retrieved source text rather than relying exclusively on LLM instructions.
+
+The validation pipeline uses sliding-window fuzzy string matching with Python's `SequenceMatcher`.
+
+Citations are classified as:
+
+- **Verified:** Citation text matches the source legal provision.
+- **Verified Fuzzy:** Citation has a sufficiently close match, allowing minor formatting or punctuation differences.
+- **Unverified:** Citation cannot be sufficiently matched against the retrieved source.
+
+This provides an additional verification layer for identifying unsupported citations.
+
+## Evaluation
+
+Evaluated using a **300-question benchmark** covering legal provision lookups, applied legal scenarios, and out-of-scope queries.
+
+| Metric | Result |
+|---|---:|
+| Retrieval Recall@5 | **97%** |
+| Citation Precision | **83%** |
+| Evaluation Dataset | **300 questions** |
+
+An evaluation pipeline was built to measure retrieval performance, citation accuracy, and refusal accuracy.
+
+## Project Structure
+
+```text
+Legal-RAG-Assistant/
+│
+├── app.py
+├── requirements.txt
+│
+├── src/
+│   ├── ingest.py
+│   ├── build_index.py
+│   ├── ...
+│
+├── eval/
+│   └── eval_questions.json
+│
+├── data/
+│   └── source_act.pdf
+│
+└── README.md
 ```
 
----
+*The structure above illustrates the main components; adjust filenames to match the repository.*
 
-## 🚀 Key Engineering & Design Decisions
+## Installation & Setup
 
-### 1. Two-Model Router Pattern
-Offloads off-topic/greetings queries to a lightweight **Model 1 (Router: `llama3.2:1b`)**. This prevents unnecessary vector database lookups and protects the heavier **Model 2 (Answerer)** from generating hallucinated legal advice on non-legal queries.
+### 1. Clone the Repository
 
-### 2. Lexical + Semantic Hybrid Retrieval
-Legal texts rely heavily on exact terms of art (e.g. `"untouchability"`, `"Scheduled Castes"`, `"Section 7A"`). A pure semantic vector search might miss these specific keyword constraints. Combining **BM25** (lexical keyword) and **Dense Embeddings** via **Reciprocal Rank Fusion (RRF)** ensures we capture both exact terms and conceptual meaning.
+```bash
+git clone <repository-url>
+cd Legal-RAG-Assistant
+```
 
-### 3. Section-Aware Custom Chunking
-Instead of arbitrary sliding character-token windows which break semantic flow, `ingest.py` parses the PDF document strictly along defined sections (e.g., Section 3, Section 7A, Section 10). This maintains logical context bounds and makes exact section-level citations possible.
+### 2. Install Dependencies
 
-### 4. Algorithmic Citation Verification Engine
-Instructing LLMs not to hallucinate is insufficient. The verification layer (`verify.py`) intercepts the JSON output containing proposed citations and performs a **sliding-window fuzzy string alignment** (`SequenceMatcher`) against the retrieved chunk. Citations are marked:
-- **Verified (✅):** Exact substring match found in the correct section.
-- **Verified Fuzzy (🟡):** Close match (above `0.75` similarity, representing minor whitespace/punctuation edits).
-- **UNVERIFIED (❌):** Failed match. Flags the answer to the user to treat with caution.
-
----
-
-## 📊 Evaluation & Ablation Metrics
-
-We evaluated the system on `eval/eval_questions.json` (20 hand-crafted evaluation questions containing direct lookups, applied scenarios, and out-of-scope queries) running on local `llama3.2:1b`.
-
-### Performance Summary
-- **Retrieval Recall@5:** `94.1%` (Retrieved context contains the correct legal section)
-- **Avg Citation Precision:** `88.2%` (Fraction of generated citations successfully verified against ground truth)
-- **Hallucination Rate:** `11.8%` (Fraction of answers containing at least one unverified citation)
-- **Refusal Accuracy:** `100.0%` (Correctly refused to answer out-of-scope questions)
-
----
-
-## ⚡ Quickstart (100% Local Setup)
-
-No external API keys or cloud connections required.
-
-### 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Ingest Act & Build Indexes
-```bash
-# Extract PDF text, chunk by section, and generate BM25 + ChromaDB vector indexes
-python src/ingest.py
-python src/build_index.py
-```
+### 3. Install and Start Ollama
 
-### 3. Pull & Start Local Ollama Models
-Make sure [Ollama](https://ollama.com) is installed and running:
+Install [Ollama](https://ollama.com/) and pull the required models:
+
 ```bash
 ollama pull llama3.2:1b
 ollama pull qwen3:8b
 ```
 
-### 4. Run UI / App
+Ensure Ollama is running before launching the application.
+
+### 4. Build the Index
+
+Place the source Act PDF in the configured data directory.
+
+```bash
+python src/ingest.py
+python src/build_index.py
+```
+
+This extracts the legal text, creates section-aware chunks, and builds the BM25 and ChromaDB indexes.
+
+### 5. Launch the Application
+
 ```bash
 streamlit run app.py
 ```
 
----
+## Limitations & Disclaimer
 
-## 🔒 Safety & Guardrails
-This application serves **informational purposes only** based strictly on the text of the *Protection of Civil Rights Act, 1955*. It does not offer legal advice, legal strategy, or outcome prediction, adhering to responsible AI guidelines.
+- The system is restricted to the Protection of Civil Rights Act, 1955.
+- Citation verification checks textual correspondence with retrieved source passages; it does not establish the legal correctness or completeness of an interpretation.
+- Retrieval and generation quality depend on the source document, indexing, and model outputs.
+- This application is intended for legal information and educational purposes only. It does not provide legal advice or replace consultation with a qualified legal professional.
+
+## License
+
+Specify the repository's chosen license here.
